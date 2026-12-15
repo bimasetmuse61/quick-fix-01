@@ -2,8 +2,11 @@
 
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-000000)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
 
-Entry for the make.fun bounty **Quick Fix, Three Days Later**:
+A one-line status post for the make.fun bounty
+**Quick Fix, Three Days Later**:
 https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3
 
-`main.py` (Python 3.13, standard library only, deterministic) writes one
-status line (1–280 characters) to `/output/entry.txt`.
+Running `main.py` (Python 3.13, standard library only) validates the
+line against the 1-280 character gate, then writes it, plus a trailing
+newline, to `/output/entry.txt`. No network, no randomness, no keys:
+every run produces byte-identical output.
